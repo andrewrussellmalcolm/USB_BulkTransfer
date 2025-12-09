@@ -1,0 +1,6 @@
+../Drivers/USBD_Vendor/Src/usbd_vendor.c:88:17:USBD_Vendor_GetCfgDesc	16	static
+../Drivers/USBD_Vendor/Src/usbd_vendor.c:95:16:USBD_Vendor_Init	16	static
+../Drivers/USBD_Vendor/Src/usbd_vendor.c:106:16:USBD_Vendor_DeInit	16	static
+../Drivers/USBD_Vendor/Src/usbd_vendor.c:114:16:USBD_Vendor_DataOut	24	static
+../Drivers/USBD_Vendor/Src/usbd_vendor.c:125:16:USBD_Vendor_DataIn	16	static
+../Drivers/USBD_Vendor/Src/usbd_vendor.c:132:9:USBD_Vendor_Send	16	static
